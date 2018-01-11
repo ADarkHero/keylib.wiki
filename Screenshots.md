@@ -1,7 +1,7 @@
 Note: The design will probably be updated in the future.
 
 ## Home Menu
-![Home Menu](https://i.imgur.com/6zDJtO5.png)
+![Home Menu](https://i.imgur.com/ZnMTV1Y.png)
 
 ## Info about an entry
 ![Info about an entry](https://i.imgur.com/c3Y7T1E.png)
